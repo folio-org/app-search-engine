@@ -1,0 +1,8 @@
+{
+  "id" : "app-search-engine-1.0.0-SNAPSHOT.100200000000002",
+  "name" : "app-search-engine",
+  "version" : "1.0.0-SNAPSHOT.100200000000002",
+  "description" : "Virtual application descriptor for an OpenSearch-compatible search engine",
+  "scope" : "platform",
+  "dependencies" : [ ]
+}
